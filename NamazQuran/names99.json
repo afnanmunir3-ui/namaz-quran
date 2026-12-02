@@ -1,0 +1,695 @@
+[
+ {
+  "n": 1,
+  "arabic": "ٱلرَّحْمَٰنُ",
+  "translit": "Ar-Rahman",
+  "urdu": "نہایت مہربان",
+  "english": "The Most Gracious"
+ },
+ {
+  "n": 2,
+  "arabic": "ٱلرَّحِيمُ",
+  "translit": "Ar-Raheem",
+  "urdu": "نہایت رحم والا",
+  "english": "The Most Merciful"
+ },
+ {
+  "n": 3,
+  "arabic": "ٱلْمَلِكُ",
+  "translit": "Al-Malik",
+  "urdu": "بادشاہ",
+  "english": "The King"
+ },
+ {
+  "n": 4,
+  "arabic": "ٱلْقُدُّوسُ",
+  "translit": "Al-Quddus",
+  "urdu": "نہایت پاک",
+  "english": "The Most Holy"
+ },
+ {
+  "n": 5,
+  "arabic": "ٱلسَّلَامُ",
+  "translit": "As-Salam",
+  "urdu": "سلامتی دینے والا",
+  "english": "The Source of Peace"
+ },
+ {
+  "n": 6,
+  "arabic": "ٱلْمُؤْمِنُ",
+  "translit": "Al-Mu'min",
+  "urdu": "امن دینے والا",
+  "english": "The Giver of Faith"
+ },
+ {
+  "n": 7,
+  "arabic": "ٱلْمُهَيْمِنُ",
+  "translit": "Al-Muhaymin",
+  "urdu": "نگہبان",
+  "english": "The Guardian"
+ },
+ {
+  "n": 8,
+  "arabic": "ٱلْعَزِيزُ",
+  "translit": "Al-Aziz",
+  "urdu": "سب پر غالب",
+  "english": "The Almighty"
+ },
+ {
+  "n": 9,
+  "arabic": "ٱلْجَبَّارُ",
+  "translit": "Al-Jabbar",
+  "urdu": "زبردست",
+  "english": "The Compeller"
+ },
+ {
+  "n": 10,
+  "arabic": "ٱلْمُتَكَبِّرُ",
+  "translit": "Al-Mutakabbir",
+  "urdu": "بڑائی والا",
+  "english": "The Supreme"
+ },
+ {
+  "n": 11,
+  "arabic": "ٱلْخَالِقُ",
+  "translit": "Al-Khaliq",
+  "urdu": "پیدا کرنے والا",
+  "english": "The Creator"
+ },
+ {
+  "n": 12,
+  "arabic": "ٱلْبَارِئُ",
+  "translit": "Al-Bari",
+  "urdu": "جان ڈالنے والا",
+  "english": "The Originator"
+ },
+ {
+  "n": 13,
+  "arabic": "ٱلْمُصَوِّرُ",
+  "translit": "Al-Musawwir",
+  "urdu": "صورت بنانے والا",
+  "english": "The Fashioner"
+ },
+ {
+  "n": 14,
+  "arabic": "ٱلْغَفَّارُ",
+  "translit": "Al-Ghaffar",
+  "urdu": "بہت بخشنے والا",
+  "english": "The Great Forgiver"
+ },
+ {
+  "n": 15,
+  "arabic": "ٱلْقَهَّارُ",
+  "translit": "Al-Qahhar",
+  "urdu": "سب پر غالب آنے والا",
+  "english": "The Subduer"
+ },
+ {
+  "n": 16,
+  "arabic": "ٱلْوَهَّابُ",
+  "translit": "Al-Wahhab",
+  "urdu": "بہت عطا کرنے والا",
+  "english": "The Bestower"
+ },
+ {
+  "n": 17,
+  "arabic": "ٱلرَّزَّاقُ",
+  "translit": "Ar-Razzaq",
+  "urdu": "رزق دینے والا",
+  "english": "The Provider"
+ },
+ {
+  "n": 18,
+  "arabic": "ٱلْفَتَّاحُ",
+  "translit": "Al-Fattah",
+  "urdu": "کھولنے والا، فیصلہ کرنے والا",
+  "english": "The Opener"
+ },
+ {
+  "n": 19,
+  "arabic": "ٱلْعَلِيمُ",
+  "translit": "Al-Aleem",
+  "urdu": "سب کچھ جاننے والا",
+  "english": "The All-Knowing"
+ },
+ {
+  "n": 20,
+  "arabic": "ٱلْقَابِضُ",
+  "translit": "Al-Qabid",
+  "urdu": "تنگی کرنے والا",
+  "english": "The Withholder"
+ },
+ {
+  "n": 21,
+  "arabic": "ٱلْبَاسِطُ",
+  "translit": "Al-Basit",
+  "urdu": "کشادگی دینے والا",
+  "english": "The Extender"
+ },
+ {
+  "n": 22,
+  "arabic": "ٱلْخَافِضُ",
+  "translit": "Al-Khafid",
+  "urdu": "پست کرنے والا",
+  "english": "The Abaser"
+ },
+ {
+  "n": 23,
+  "arabic": "ٱلرَّافِعُ",
+  "translit": "Ar-Rafi",
+  "urdu": "بلند کرنے والا",
+  "english": "The Exalter"
+ },
+ {
+  "n": 24,
+  "arabic": "ٱلْمُعِزُّ",
+  "translit": "Al-Mu'izz",
+  "urdu": "عزت دینے والا",
+  "english": "The Honourer"
+ },
+ {
+  "n": 25,
+  "arabic": "ٱلْمُذِلُّ",
+  "translit": "Al-Mudhill",
+  "urdu": "ذلت دینے والا",
+  "english": "The Humiliator"
+ },
+ {
+  "n": 26,
+  "arabic": "ٱلسَّمِيعُ",
+  "translit": "As-Samee",
+  "urdu": "سب سننے والا",
+  "english": "The All-Hearing"
+ },
+ {
+  "n": 27,
+  "arabic": "ٱلْبَصِيرُ",
+  "translit": "Al-Baseer",
+  "urdu": "سب دیکھنے والا",
+  "english": "The All-Seeing"
+ },
+ {
+  "n": 28,
+  "arabic": "ٱلْحَكَمُ",
+  "translit": "Al-Hakam",
+  "urdu": "فیصلہ کرنے والا",
+  "english": "The Judge"
+ },
+ {
+  "n": 29,
+  "arabic": "ٱلْعَدْلُ",
+  "translit": "Al-Adl",
+  "urdu": "انصاف کرنے والا",
+  "english": "The Just"
+ },
+ {
+  "n": 30,
+  "arabic": "ٱللَّطِيفُ",
+  "translit": "Al-Lateef",
+  "urdu": "باریک بین، مہربان",
+  "english": "The Subtle One"
+ },
+ {
+  "n": 31,
+  "arabic": "ٱلْخَبِيرُ",
+  "translit": "Al-Khabeer",
+  "urdu": "ہر بات سے باخبر",
+  "english": "The All-Aware"
+ },
+ {
+  "n": 32,
+  "arabic": "ٱلْحَلِيمُ",
+  "translit": "Al-Haleem",
+  "urdu": "بردبار",
+  "english": "The Forbearing"
+ },
+ {
+  "n": 33,
+  "arabic": "ٱلْعَظِيمُ",
+  "translit": "Al-Azeem",
+  "urdu": "عظمت والا",
+  "english": "The Magnificent"
+ },
+ {
+  "n": 34,
+  "arabic": "ٱلْغَفُورُ",
+  "translit": "Al-Ghafoor",
+  "urdu": "بخشنے والا",
+  "english": "The All-Forgiving"
+ },
+ {
+  "n": 35,
+  "arabic": "ٱلشَّكُورُ",
+  "translit": "Ash-Shakoor",
+  "urdu": "قدر دان",
+  "english": "The Appreciative"
+ },
+ {
+  "n": 36,
+  "arabic": "ٱلْعَلِيُّ",
+  "translit": "Al-Aliyy",
+  "urdu": "بلند مرتبہ",
+  "english": "The Most High"
+ },
+ {
+  "n": 37,
+  "arabic": "ٱلْكَبِيرُ",
+  "translit": "Al-Kabeer",
+  "urdu": "سب سے بڑا",
+  "english": "The Most Great"
+ },
+ {
+  "n": 38,
+  "arabic": "ٱلْحَفِيظُ",
+  "translit": "Al-Hafeedh",
+  "urdu": "حفاظت کرنے والا",
+  "english": "The Preserver"
+ },
+ {
+  "n": 39,
+  "arabic": "ٱلْمُقِيتُ",
+  "translit": "Al-Muqeet",
+  "urdu": "روزی پہنچانے والا",
+  "english": "The Sustainer"
+ },
+ {
+  "n": 40,
+  "arabic": "ٱلْحَسِيبُ",
+  "translit": "Al-Haseeb",
+  "urdu": "حساب لینے والا",
+  "english": "The Reckoner"
+ },
+ {
+  "n": 41,
+  "arabic": "ٱلْجَلِيلُ",
+  "translit": "Al-Jaleel",
+  "urdu": "جلال والا",
+  "english": "The Majestic"
+ },
+ {
+  "n": 42,
+  "arabic": "ٱلْكَرِيمُ",
+  "translit": "Al-Kareem",
+  "urdu": "کرم کرنے والا",
+  "english": "The Most Generous"
+ },
+ {
+  "n": 43,
+  "arabic": "ٱلرَّقِيبُ",
+  "translit": "Ar-Raqeeb",
+  "urdu": "نگران",
+  "english": "The Watchful"
+ },
+ {
+  "n": 44,
+  "arabic": "ٱلْمُجِيبُ",
+  "translit": "Al-Mujeeb",
+  "urdu": "دعا قبول کرنے والا",
+  "english": "The Responsive"
+ },
+ {
+  "n": 45,
+  "arabic": "ٱلْوَاسِعُ",
+  "translit": "Al-Wasi",
+  "urdu": "وسعت والا",
+  "english": "The All-Encompassing"
+ },
+ {
+  "n": 46,
+  "arabic": "ٱلْحَكِيمُ",
+  "translit": "Al-Hakeem",
+  "urdu": "حکمت والا",
+  "english": "The All-Wise"
+ },
+ {
+  "n": 47,
+  "arabic": "ٱلْوَدُودُ",
+  "translit": "Al-Wadood",
+  "urdu": "محبت کرنے والا",
+  "english": "The Most Loving"
+ },
+ {
+  "n": 48,
+  "arabic": "ٱلْمَجِيدُ",
+  "translit": "Al-Majeed",
+  "urdu": "بزرگی والا",
+  "english": "The Most Glorious"
+ },
+ {
+  "n": 49,
+  "arabic": "ٱلْبَاعِثُ",
+  "translit": "Al-Ba'ith",
+  "urdu": "اٹھانے والا",
+  "english": "The Resurrector"
+ },
+ {
+  "n": 50,
+  "arabic": "ٱلشَّهِيدُ",
+  "translit": "Ash-Shaheed",
+  "urdu": "گواہ",
+  "english": "The Witness"
+ },
+ {
+  "n": 51,
+  "arabic": "ٱلْحَقُّ",
+  "translit": "Al-Haqq",
+  "urdu": "سچا، برحق",
+  "english": "The Absolute Truth"
+ },
+ {
+  "n": 52,
+  "arabic": "ٱلْوَكِيلُ",
+  "translit": "Al-Wakeel",
+  "urdu": "کارساز",
+  "english": "The Trustee"
+ },
+ {
+  "n": 53,
+  "arabic": "ٱلْقَوِيُّ",
+  "translit": "Al-Qawiyy",
+  "urdu": "طاقت والا",
+  "english": "The All-Strong"
+ },
+ {
+  "n": 54,
+  "arabic": "ٱلْمَتِينُ",
+  "translit": "Al-Mateen",
+  "urdu": "مضبوط",
+  "english": "The Firm"
+ },
+ {
+  "n": 55,
+  "arabic": "ٱلْوَلِيُّ",
+  "translit": "Al-Waliyy",
+  "urdu": "دوست، مددگار",
+  "english": "The Protecting Friend"
+ },
+ {
+  "n": 56,
+  "arabic": "ٱلْحَمِيدُ",
+  "translit": "Al-Hameed",
+  "urdu": "تعریف کے لائق",
+  "english": "The Praiseworthy"
+ },
+ {
+  "n": 57,
+  "arabic": "ٱلْمُحْصِيُّ",
+  "translit": "Al-Muhsee",
+  "urdu": "شمار کرنے والا",
+  "english": "The Appraiser"
+ },
+ {
+  "n": 58,
+  "arabic": "ٱلْمُبْدِئُ",
+  "translit": "Al-Mubdi",
+  "urdu": "ابتدا کرنے والا",
+  "english": "The Originator"
+ },
+ {
+  "n": 59,
+  "arabic": "ٱلْمُعِيدُ",
+  "translit": "Al-Mu'eed",
+  "urdu": "دوبارہ پیدا کرنے والا",
+  "english": "The Restorer"
+ },
+ {
+  "n": 60,
+  "arabic": "ٱلْمُحْيِي",
+  "translit": "Al-Muhyi",
+  "urdu": "زندگی دینے والا",
+  "english": "The Giver of Life"
+ },
+ {
+  "n": 61,
+  "arabic": "ٱلْمُمِيتُ",
+  "translit": "Al-Mumeet",
+  "urdu": "موت دینے والا",
+  "english": "The Bringer of Death"
+ },
+ {
+  "n": 62,
+  "arabic": "ٱلْحَيُّ",
+  "translit": "Al-Hayy",
+  "urdu": "ہمیشہ زندہ",
+  "english": "The Ever-Living"
+ },
+ {
+  "n": 63,
+  "arabic": "ٱلْقَيُّومُ",
+  "translit": "Al-Qayyoom",
+  "urdu": "سب کو سنبھالنے والا",
+  "english": "The Sustainer of All"
+ },
+ {
+  "n": 64,
+  "arabic": "ٱلْوَاجِدُ",
+  "translit": "Al-Wajid",
+  "urdu": "پانے والا",
+  "english": "The Perceiver"
+ },
+ {
+  "n": 65,
+  "arabic": "ٱلْمَاجِدُ",
+  "translit": "Al-Majid",
+  "urdu": "بزرگی والا",
+  "english": "The Illustrious"
+ },
+ {
+  "n": 66,
+  "arabic": "ٱلْوَاحِدُ",
+  "translit": "Al-Wahid",
+  "urdu": "اکیلا",
+  "english": "The One"
+ },
+ {
+  "n": 67,
+  "arabic": "ٱلصَّمَدُ",
+  "translit": "As-Samad",
+  "urdu": "بے نیاز",
+  "english": "The Eternal Refuge"
+ },
+ {
+  "n": 68,
+  "arabic": "ٱلْقَادِرُ",
+  "translit": "Al-Qadir",
+  "urdu": "قدرت والا",
+  "english": "The All-Powerful"
+ },
+ {
+  "n": 69,
+  "arabic": "ٱلْمُقْتَدِرُ",
+  "translit": "Al-Muqtadir",
+  "urdu": "کامل قدرت والا",
+  "english": "The Determiner"
+ },
+ {
+  "n": 70,
+  "arabic": "ٱلْمُقَدِّمُ",
+  "translit": "Al-Muqaddim",
+  "urdu": "آگے کرنے والا",
+  "english": "The Expediter"
+ },
+ {
+  "n": 71,
+  "arabic": "ٱلْمُؤَخِّرُ",
+  "translit": "Al-Mu'akhkhir",
+  "urdu": "پیچھے کرنے والا",
+  "english": "The Delayer"
+ },
+ {
+  "n": 72,
+  "arabic": "ٱلْأَوَّلُ",
+  "translit": "Al-Awwal",
+  "urdu": "سب سے پہلا",
+  "english": "The First"
+ },
+ {
+  "n": 73,
+  "arabic": "ٱلْآخِرُ",
+  "translit": "Al-Akhir",
+  "urdu": "سب سے آخری",
+  "english": "The Last"
+ },
+ {
+  "n": 74,
+  "arabic": "ٱلظَّاهِرُ",
+  "translit": "Az-Zahir",
+  "urdu": "ظاہر",
+  "english": "The Manifest"
+ },
+ {
+  "n": 75,
+  "arabic": "ٱلْبَاطِنُ",
+  "translit": "Al-Batin",
+  "urdu": "پوشیدہ",
+  "english": "The Hidden"
+ },
+ {
+  "n": 76,
+  "arabic": "ٱلْوَالِي",
+  "translit": "Al-Wali",
+  "urdu": "حاکم، متولی",
+  "english": "The Governor"
+ },
+ {
+  "n": 77,
+  "arabic": "ٱلْمُتَعَالِي",
+  "translit": "Al-Muta'ali",
+  "urdu": "سب سے بلند",
+  "english": "The Most Exalted"
+ },
+ {
+  "n": 78,
+  "arabic": "ٱلْبَرُّ",
+  "translit": "Al-Barr",
+  "urdu": "احسان کرنے والا",
+  "english": "The Source of Goodness"
+ },
+ {
+  "n": 79,
+  "arabic": "ٱلتَّوَّابُ",
+  "translit": "At-Tawwab",
+  "urdu": "توبہ قبول کرنے والا",
+  "english": "The Acceptor of Repentance"
+ },
+ {
+  "n": 80,
+  "arabic": "ٱلْمُنْتَقِمُ",
+  "translit": "Al-Muntaqim",
+  "urdu": "بدلہ لینے والا",
+  "english": "The Avenger"
+ },
+ {
+  "n": 81,
+  "arabic": "ٱلْعَفُوُّ",
+  "translit": "Al-Afuww",
+  "urdu": "معاف کرنے والا",
+  "english": "The Pardoner"
+ },
+ {
+  "n": 82,
+  "arabic": "ٱلرَّؤُوفُ",
+  "translit": "Ar-Ra'oof",
+  "urdu": "شفقت کرنے والا",
+  "english": "The Most Kind"
+ },
+ {
+  "n": 83,
+  "arabic": "مَالِكُ ٱلْمُلْكِ",
+  "translit": "Malik-ul-Mulk",
+  "urdu": "ملک کا مالک",
+  "english": "Master of the Kingdom"
+ },
+ {
+  "n": 84,
+  "arabic": "ذُو ٱلْجَلَالِ وَٱلْإِكْرَامِ",
+  "translit": "Dhul-Jalali wal-Ikram",
+  "urdu": "جلال و اکرام والا",
+  "english": "Lord of Majesty and Honour"
+ },
+ {
+  "n": 85,
+  "arabic": "ٱلْمُقْسِطُ",
+  "translit": "Al-Muqsit",
+  "urdu": "انصاف کرنے والا",
+  "english": "The Equitable"
+ },
+ {
+  "n": 86,
+  "arabic": "ٱلْجَامِعُ",
+  "translit": "Al-Jami",
+  "urdu": "جمع کرنے والا",
+  "english": "The Gatherer"
+ },
+ {
+  "n": 87,
+  "arabic": "ٱلْغَنِيُّ",
+  "translit": "Al-Ghaniyy",
+  "urdu": "بے نیاز، غنی",
+  "english": "The Self-Sufficient"
+ },
+ {
+  "n": 88,
+  "arabic": "ٱلْمُغْنِي",
+  "translit": "Al-Mughni",
+  "urdu": "غنی کرنے والا",
+  "english": "The Enricher"
+ },
+ {
+  "n": 89,
+  "arabic": "ٱلْمَانِعُ",
+  "translit": "Al-Mani",
+  "urdu": "روکنے والا",
+  "english": "The Preventer"
+ },
+ {
+  "n": 90,
+  "arabic": "ٱلضَّارُّ",
+  "translit": "Ad-Darr",
+  "urdu": "نقصان پہنچانے والا",
+  "english": "The Distresser"
+ },
+ {
+  "n": 91,
+  "arabic": "ٱلنَّافِعُ",
+  "translit": "An-Nafi",
+  "urdu": "نفع دینے والا",
+  "english": "The Benefactor"
+ },
+ {
+  "n": 92,
+  "arabic": "ٱلنُّورُ",
+  "translit": "An-Noor",
+  "urdu": "نور",
+  "english": "The Light"
+ },
+ {
+  "n": 93,
+  "arabic": "ٱلْهَادِي",
+  "translit": "Al-Hadi",
+  "urdu": "رہنمائی کرنے والا",
+  "english": "The Guide"
+ },
+ {
+  "n": 94,
+  "arabic": "ٱلْبَدِيعُ",
+  "translit": "Al-Badi",
+  "urdu": "نئی ایجاد کرنے والا",
+  "english": "The Incomparable Originator"
+ },
+ {
+  "n": 95,
+  "arabic": "ٱلْبَاقِي",
+  "translit": "Al-Baqi",
+  "urdu": "ہمیشہ رہنے والا",
+  "english": "The Everlasting"
+ },
+ {
+  "n": 96,
+  "arabic": "ٱلْوَارِثُ",
+  "translit": "Al-Warith",
+  "urdu": "وارث",
+  "english": "The Inheritor"
+ },
+ {
+  "n": 97,
+  "arabic": "ٱلرَّشِيدُ",
+  "translit": "Ar-Rasheed",
+  "urdu": "راست باز",
+  "english": "The Guide to Right Path"
+ },
+ {
+  "n": 98,
+  "arabic": "ٱلصَّبُورُ",
+  "translit": "As-Saboor",
+  "urdu": "صبر والا",
+  "english": "The Most Patient"
+ },
+ {
+  "n": 99,
+  "arabic": "ٱلْأَحَدُ",
+  "translit": "Al-Ahad",
+  "urdu": "یکتا",
+  "english": "The Unique"
+ }
+]
