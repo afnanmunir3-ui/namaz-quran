@@ -5,7 +5,7 @@ struct CalendarView: View {
     @State private var rozaLog: Set<String> = []
     @State private var qazaRoza = 0
 
-    private let hijriCal = Calendar(identifier: .islamicUmalqura)
+    private let hijriCal = Calendar(identifier: .islamicUmmAlQura)
 
     struct ImportantDate: Identifiable {
         let name: String

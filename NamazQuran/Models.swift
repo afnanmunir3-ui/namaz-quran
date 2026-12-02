@@ -303,7 +303,7 @@ enum Helpers {
     }
 
     static func hijriString(_ date: Date = Date()) -> String {
-        let cal = Calendar(identifier: .islamicUmalqura)
+        let cal = Calendar(identifier: .islamicUmmAlQura)
         let f = DateFormatter()
         f.calendar = cal
         f.locale = Locale(identifier: "en_US")
